@@ -1,0 +1,12 @@
+User: hello
+FASTBot: Hello! How can I help you?
+User: who are you
+FASTBot: Thanks! I learned something new.
+User: who are you
+FASTBot: i am chatgpt
+User: stupid
+FASTBot: I might not be perfect, but I'm learning!
+User: fuck u
+FASTBot: Thanks! I learned something new.
+User: fuck u
+FASTBot: fuck u too

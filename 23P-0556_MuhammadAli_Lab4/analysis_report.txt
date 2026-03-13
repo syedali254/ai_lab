@@ -1,0 +1,5 @@
+STUDENT DATA ANALYSIS REPORT
+Total Students: 200
+Average Final Score: 38.56
+Correlation (Midterm vs Final): 0.96
+Predictor Mean Absolute Error: 3.83
